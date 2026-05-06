@@ -13,15 +13,7 @@ st.title("🤖 GenAI Retrevia Agent")
 st.markdown("Ask the agent anything — powered by your Databricks serving endpoint.")
 
 token = st.secrets["DATABRICKS_TOKEN"]
-
-# Sidebar for configuration
-with st.sidebar:
-    st.header("Configuration")
-    token = st.text_input("API Token", type="password", value=token)
-    endpoint_url = st.text_input(
-        "Endpoint URL",
-        value="https://dbc-0726d26f-3749.cloud.databricks.com/serving-endpoints/agents_isa632_7474656346303369-shanz3-getstarted_genai_retrevia/invocations"
-    )
+endpoint_url = "https://dbc-0726d26f-3749.cloud.databricks.com/serving-endpoints/agents_isa632_7474656346303369-shanz3-getstarted_genai_retrevia/invocations"
 
 # Initialize chat history
 if "messages" not in st.session_state:
